@@ -11,6 +11,9 @@ summary: 本报告涵盖StorageGRID上的大数据分析。
 :imagesdir: ../media/
 
 
+[role="lead"]
+大数据分析是基于对象存储的数据湖最常见的用例之一。在选择分析平台时，了解数据仓库和湖仓技术如何与 S3 对象存储交互，可以帮助您优化性能、可扩展性和运营效率。StorageGRID 为分析工作负载提供与 S3 兼容的对象存储，包括 Apache Spark、Dremio、Trino 和 Starburst 等平台。
+
 
 
 [[netapp-storagegrid-use-cases]]

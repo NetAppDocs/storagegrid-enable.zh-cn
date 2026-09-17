@@ -3457,4 +3457,5 @@ StorageGRID可以通过为存储节点或运行负载平衡器和管理节点的
   <block id="8f58f72ce7022a4fdfe329ca00a2e451" category="list-text">Thales CipherTrust Manager 2.21</block>
   <block id="b0ff3f641f5c47519d662ddd7719ff87" category="sidebar">StorageGRID 12.1</block>
   <block id="147e111488eb55eac75032941f65577f" category="list-text">WEKA v3.10 或更高版本</block>
+  <block id="7408450fc527ea7cf95ee02a041a379b" category="paragraph">大数据分析是基于对象存储的数据湖最常见的用例之一。在选择分析平台时，了解数据仓库和湖仓技术如何与 S3 对象存储交互，可以帮助您优化性能、可扩展性和运营效率。StorageGRID 为分析工作负载提供与 S3 兼容的对象存储，包括 Apache Spark、Dremio、Trino 和 Starburst 等平台。</block>
 </blocks>
