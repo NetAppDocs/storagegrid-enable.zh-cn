@@ -260,7 +260,7 @@ Aug 22 15:14:24 aj-deb-prom01 prometheus[6498]: ts=2022-08-22T19:14:24.832Z call
 Aug 22 15:14:24 aj-deb-prom01 prometheus[6498]: ts=2022-08-22T19:14:24.832Z caller=main.go:961 level=info msg="Server is ready to receive web requests."
 Aug 22 15:14:24 aj-deb-prom01 prometheus[6498]: ts=2022-08-22T19:14:24.832Z caller=manager.go:941 level=info component="rule manager" msg="Starting rule manager..."
 ----
-. 现在、您应该能够浏览到Prometheus服务器的UI http://Prometheus-server:9090[] 并查看UI
+. 您现在应该能够浏览到 prometheus 服务器的用户界面 \http://<prometheus-server-ip>:9090 并查看用户界面
 +
 image:prometheus/prometheus_ui.png["Prometheus UI页面"]
 
@@ -318,7 +318,7 @@ sudo systemctl daemon-reload
 sudo systemctl start grafana-server
 sudo systemctl enable grafana-server.service
 ----
-. 现在、Grafana已安装并正在运行。打开浏览器访问HTTP：//Prometheus-server：3000时、您将看到Grafana登录页面。
+. Grafana 现已安装并运行。当您打开浏览器访问 \http://<prometheus-server-ip>:3000 时，您将看到 Grafana 登录页面。
 . 默认登录凭据为admin/admin、您应根据提示设置新密码。
 
 

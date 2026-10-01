@@ -31,7 +31,7 @@ summary: 了解StorageGRID对象存储解决方案不可或缺的安全功能。
 
 本文旨在成为一份安全数据表——它没有详细说明如何配置系统以支持其中列举的默认未配置的安全功能。这 https://docs.netapp.com/us-en/storagegrid/harden/index.html["《StorageGRID加强指南》"^]可在官方 https://docs.netapp.com/us-en/storagegrid/["StorageGRID 文档"^]页。
 
-除了本报告中介绍的功能之外，StorageGRID还遵循 https://www.netapp.com/us/legal/vulnerability-response.aspx["NetApp产品安全漏洞响应和通知策略"^]。根据产品安全事件响应流程、对报告的漏洞进行验证和响应。
+除了本报告中介绍的功能之外，StorageGRID 遵循 https://security.netapp.com/policy/["NetApp产品安全漏洞响应和通知策略"^]。报告的漏洞将根据产品安全事件响应流程进行验证和响应。
 
 NetApp StorageGRID可为要求苛刻的企业对象存储用例提供高级安全功能。
 
