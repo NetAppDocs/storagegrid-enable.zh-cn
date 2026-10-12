@@ -196,14 +196,17 @@ NOTE: 在生产环境中、客户应在StorageGRID S3负载平衡器端点上实
 以下列表简要说明了本示例中使用的参数。有关所有必需参数和可选参数的详细说明、请参见Vertica文档。
 
 +
-** -x <在中创建的授权文件的路径/文件名 <<createauthorization,"创建授权文件以访问S3端点">> >。
+** `-x <path/filename of authorization file>`
++
+有关授权文件的详细信息，请参阅<<createauthorization,创建授权文件以访问S3端点>>。
+
 +
 成功创建后、授权详细信息将存储在数据库中。您可以删除此文件、以避免公开S3密钥。
 
-** -communal-storage-location <S3：//storagegrid bucketname>
-** -s <用于此数据库的Vertica节点的逗号分隔列表>
-** -d <要创建的数据库名称>
-** -p <要为此新数据库设置的密码>。例如、请参见以下命令示例：
+** `--communal-storage-location <s3://storagegrid bucketname>`
+** `-s <comma-separated list of Vertica nodes to be used for this database>`
+** `-d <name of database to be created>`
+** `-p <password to be set for this new database>` 例如，请参见以下示例命令：
 +
 [listing]
 ----

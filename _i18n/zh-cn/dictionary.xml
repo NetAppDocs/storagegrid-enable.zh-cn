@@ -180,13 +180,7 @@
   <block id="6ed9ef1283f8a665ad7dbfe450f4616c" category="paragraph">要创建Eon内部数据库、请执行以下步骤：</block>
   <block id="c8fac0ae7f28a985c6f7041e704cb9e9" category="list-text">要创建数据库、请使用`admintools create_db`工具。</block>
   <block id="ba1f54172ea851b435ebad930979214e" category="paragraph">以下列表简要说明了本示例中使用的参数。有关所有必需参数和可选参数的详细说明、请参见Vertica文档。</block>
-  <block id="d560ea5a8e684843d3e61026f97988ea" category="inline-xref">"创建授权文件以访问S3端点"</block>
-  <block id="49231ccf7e1f2892d02e363b3996f6b1" category="list-text">-x &lt;在中创建的授权文件的路径/文件名 <block ref="ff01d755c02cf9eac8acabe776f4ae31" category="inline-xref-macro-rx"></block> &gt;。</block>
   <block id="f405bc9fea0f983aec86bf3b39598931" category="paragraph">成功创建后、授权详细信息将存储在数据库中。您可以删除此文件、以避免公开S3密钥。</block>
-  <block id="8bb92892cb170f0a2e9faa38b08707d2" category="list-text">-communal-storage-location &lt;S3：//storagegrid bucketname&gt;</block>
-  <block id="730286a138b893db744ec9b6d5eb53cc" category="list-text">-s &lt;用于此数据库的Vertica节点的逗号分隔列表&gt;</block>
-  <block id="ff3ce7ef8f8faa42ab218e0e6a952005" category="list-text">-d &lt;要创建的数据库名称&gt;</block>
-  <block id="cbfebf618a39b6eebd458ebccb35811d" category="list-text">-p &lt;要为此新数据库设置的密码&gt;。例如、请参见以下命令示例：</block>
   <block id="f0f9a3849fe5730a2c9d6f1fec222ca3" category="paragraph">根据数据库的节点数、创建新数据库需要几分钟的持续时间。首次创建数据库时、系统将提示您接受许可协议。</block>
   <block id="3b8065a08e54f4e0956f3b822ffb8a91" category="paragraph">例如、请参见以下授权文件示例和`create db`命令：</block>
   <block id="011babd6bb6bec44f7f5c42f6c3e7a38" category="cell">对象大小(字节)</block>
@@ -3458,4 +3452,10 @@ StorageGRID可以通过为存储节点或运行负载平衡器和管理节点的
   <block id="77a99c68d4a1bcc489efaedf2f81d8ac" category="list-text">更新并应用最新的 Enterprise Vault 配置文件，以启用受支持的存储解决方案，如 NetApp StorageGRID。有关详细信息，请参见此处<block ref="5906a7358f9e1d2351926b6621eb4acd" category="inline-link-rx"></block>。</block>
   <block id="00a090a871a0df6adc9219e75e6aed51" category="list-text">您现在应该能够浏览到 prometheus 服务器的用户界面 \http://&lt;prometheus-server-ip&gt;:9090 并查看用户界面</block>
   <block id="973ed7db4a25bc3f01fccde97b27c7a1" category="list-text">Grafana 现已安装并运行。当您打开浏览器访问 \http://&lt;prometheus-server-ip&gt;:3000 时，您将看到 Grafana 登录页面。</block>
+  <block id="e64c46bb4ce9a526df258e7f1272a8bf" category="list-text"><block ref="6c54c99ba9534ff26f0be55aca43ba88" prefix="" category="inline-code"></block></block>
+  <block id="27e5401a5432522c4a59659b79949bda" category="paragraph">有关授权文件的详细信息，请参阅<block ref="5652bb278cd06b6326f440573e03522e" category="inline-xref-macro-rx"></block>。</block>
+  <block id="deef0d341b8cf5253a456575b59ad3ce" category="list-text"><block ref="399fa6cc0d3e7718be729c48c6cbd287" prefix="" category="inline-code"></block></block>
+  <block id="9bcef99ac69179506104bc1a219370b4" category="list-text"><block ref="778e8289811af1130cb32a43d9f5bebf" prefix="" category="inline-code"></block></block>
+  <block id="85d18b76832b43fb6d1cbc2dbcbb077d" category="list-text"><block ref="b601ce715bcbacbaf5adf14ea523938a" prefix="" category="inline-code"></block></block>
+  <block id="1ea1e8a4588340cf0e25df3c8bc69bb7" category="list-text"><block ref="09f7639dfb26383ef118c948a1c0001b" prefix="" category="inline-code"></block> 例如，请参见以下示例命令：</block>
 </blocks>
