@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: technical-reports/commvault-solution-overview.html 
 keywords: Backup, on-premises, commvault, storagegrid, object, S3, WORM 
-summary: 了解客户和NetApp IT实施的StorageGRID配置的少数用例。 
+summary: 查看已测试的 Commvault 和 StorageGRID 解决方案，包括实验室设置中使用的 ILM 策略、硬件规格和软件要求。 
 ---
-= 经过测试的解决方案概述
+= 测试的 Commvault 和 NetApp StorageGRID 解决方案配置
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,14 +14,14 @@ summary: 了解客户和NetApp IT实施的StorageGRID配置的少数用例。
 
 
 [role="lead"]
-经过测试的解决方案将NetApp解决方案相结合、打造出功能强大的联合解决方案。
+经过测试的解决方案将 Commvault 数据保护软件和 NetApp StorageGRID 对象存储集成到一个联合备份解决方案中。在规划自己的部署时，请将实验室配置作为参考。
 
 
 
 [[solution-setup]]
 == 解决方案设置
 
-在实验室设置中、StorageGRID环境包含四个NetApp StorageGRID SG5712设备、一个虚拟主管理节点和一个虚拟网关节点。SG5712设备是入门级选项—一种基线配置。选择NetApp StorageGRID SG5760或SG6060等性能更高的设备选项可以显著提高性能。请咨询NetApp StorageGRID 解决方案 架构师以获得规模估算帮助。
+在实验室设置中， StorageGRID 环境由四个 NetApp StorageGRID SG5712 设备、一个虚拟主管理节点和一个虚拟网关节点组成。SG5712 设备是入门级选项，是基准配置。选择更高性能的设备选项，如 NetApp StorageGRID SG5760 或 SG6060 ，可以提供显著的性能优势。请咨询您的 NetApp StorageGRID 解决方案架构师以获得规模调整帮助。
 
 对于其数据保护策略、StorageGRID使用集成生命周期管理(ILM)策略来管理和保护数据。在策略中自上而下评估ILM规则。我们实施了下表所示的ILM策略：
 
@@ -54,7 +54,7 @@ summary: 了解客户和NetApp IT实施的StorageGRID配置的少数用例。
 [[storagegrid-hardware-specifications]]
 == StorageGRID硬件规格
 
-下表介绍了此测试中使用的NetApp StorageGRID硬件。采用10Gbps网络连接的StorageGRID SG5712设备是入门级选项、代表了一种基线配置。也可以为SG5712配置25 Gbps网络连接。
+具有 10Gbps 网络的 StorageGRID SG5712 设备是入门级选项，代表基准配置。或者，可以将 SG5712 配置为 25Gbps 网络。下表描述了本测试中使用的 NetApp StorageGRID 硬件：
 
 [cols="1a,1a,1a,1a,1a"]
 |===
@@ -80,9 +80,9 @@ StorageGRID SG5712设备
 [[commvault-and-storagegrid-software-requirements]]
 == Commvault"和StorageGRID软件要求
 
-下表列出了在我们的测试中安装在VMware软件上的Commvell和NetApp StorageGRID软件的软件要求。安装了四个MediaAgent数据传输管理器和一个CommServe服务器。在测试中、我们为VMware基础架构实施了10 Gbps网络连接。下表
+本节介绍了为进行测试而安装在 VMware 上的 Commvault 和 NetApp StorageGRID 软件。安装了四个 MediaAgent 数据传输管理器和一个 CommServe 服务器。在测试中，为 VMware 基础架构实施了 10Gbps 网络。
 
-下表列出了Commvaults软件的总体系统要求：
+下表列出了 Commvault 软件的总系统要求：
 
 [cols="1a,1a,1a,1a,1a,1a"]
 |===
@@ -183,9 +183,9 @@ DDB
 200-80000 K
 
 |===
-在测试环境中、VMware上的NetApp E系列E2812存储阵列上部署了一个虚拟主管理节点和一个虚拟网关节点。每个节点都位于一台单独的服务器上、具有下表所述的最低生产环境要求：
+在测试环境中，一个虚拟主管理节点和一个虚拟网关节点部署在 NetApp E-Series E2812 存储阵列上的 VMware 上。每个节点都位于满足生产环境最低要求的单独服务器上。
 
-下表列出了StorageGRID虚拟管理节点和网关节点的要求：
+下表列出了 StorageGRID 虚拟管理节点和网关节点的要求：
 
 [cols="1a,1a,1a,1a,1a"]
 |===

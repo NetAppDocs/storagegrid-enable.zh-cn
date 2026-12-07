@@ -1367,7 +1367,6 @@ DERMIO使用字节范围GET在查询期间同时从同一对象中提取不同�
   <block id="95493dca7eed37cfb9bfd6cc90ef1959" category="paragraph">高级功能(实时还原)</block>
   <block id="eaa4dc5078017a5c5bebf383ab6f5124" category="paragraph">supported</block>
   <block id="aa7f77e663b832d5b0e544c5511e680c" category="paragraph">不支持</block>
-  <block id="4e50e1ccf2606dc28761309b196f635e" category="paragraph">经过测试的解决方案将NetApp解决方案相结合、打造出功能强大的联合解决方案。</block>
   <block id="8de8885619770caac462899bd9ad1a3c" category="paragraph">Commvault"完整备份和恢复"软件是一款企业级集成数据和信息管理解决方案、在单一平台上从头构建、并具有统一的代码库。它的所有功能都共享后端技术、从而在保护、管理和访问数据方面提供完全集成的方法所带来的无与伦比的优势和优势。该软件包含用于保护、归档、分析、复制和搜索数据的模块。这些模块共享一组通用的后端服务和高级功能、这些服务和功能可以彼此无缝交互。解决方案可解决企业中数据管理的所有方面、同时提供无限可扩展性以及前所未有的数据和信息控制。</block>
   <block id="d578ff088a7606a2f2f8b20f068b5b62" category="paragraph">CommVault软件平台的主要功能包括：</block>
   <block id="a9f9086df1d2d57873ce7ad72a8f3503" category="list-text">完整的数据保护解决方案、支持虚拟和物理服务器、NAS系统、基于云的基础架构和移动设备上的所有主要操作系统、应用程序和数据库。</block>
@@ -1386,7 +1385,6 @@ DERMIO使用字节范围GET在查询期间同时从同一对象中提取不同�
   <block id="d470af9a0291f968f65b28b830fc86cd" category="list-text">将对象复制到远程站点、以最大程度地降低WAN延迟和成本。</block>
   <block id="7bd9a8aa8ea326b44f2bcde2f3609ff5" category="paragraph">当StorageGRID存储对象时、无论该对象位于何处或存在多少副本、您都可以将其作为一个对象进行访问。这种行为对于灾难恢复至关重要、因为借助这种行为、即使数据的一个备份副本损坏、StorageGRID也能够还原数据。</block>
   <block id="118e6fb1b88f8c0f0cfd7dee3bf51a37" category="paragraph">将备份数据保留在主存储中的成本可能很高。使用NetApp StorageGRID时、您可以通过将非活动备份数据迁移到StorageGRID来释放主存储上的空间、同时还可以从StorageGRID的众多功能中受益。备份数据的价值会随着时间的推移而变化、存储成本也会随之变化。StorageGRID可以最大限度地降低主存储的成本、同时提高数据的持久性。</block>
-  <block id="a3ad938334ebe31fa6bd5526fdde0c2d" category="paragraph">在实验室设置中、StorageGRID环境包含四个NetApp StorageGRID SG5712设备、一个虚拟主管理节点和一个虚拟网关节点。SG5712设备是入门级选项—一种基线配置。选择NetApp StorageGRID SG5760或SG6060等性能更高的设备选项可以显著提高性能。请咨询NetApp StorageGRID 解决方案 架构师以获得规模估算帮助。</block>
   <block id="9bae64ff51701a09557836797ee3739f" category="cell">ILM规则</block>
   <block id="619dd4db8171a8f1bf978f44c9cf10c4" category="cell">限定符</block>
   <block id="80cb0c66c0080d1e4c291f66705ba62d" category="cell">载入行为</block>
@@ -1898,12 +1896,7 @@ StorageGRID可以通过为存储节点或运行负载平衡器和管理节点的
   <block id="5ace00d58e334797dd5e45b5bf7c59af" category="section-title">解决方案设置</block>
   <block id="2be15e39561fa84b25d0eba23d56166d" category="paragraph">对于其数据保护策略、StorageGRID使用集成生命周期管理(ILM)策略来管理和保护数据。在策略中自上而下评估ILM规则。我们实施了下表所示的ILM策略：</block>
   <block id="fabdad0ed11dbcf22ebcc439b13c8b39" category="section-title">StorageGRID硬件规格</block>
-  <block id="9b937818d08afa5201fb28d96b471ef4" category="paragraph">下表介绍了此测试中使用的NetApp StorageGRID硬件。采用10Gbps网络连接的StorageGRID SG5712设备是入门级选项、代表了一种基线配置。也可以为SG5712配置25 Gbps网络连接。</block>
   <block id="504f6d3f951c7f8eedbdd452f719fd08" category="section-title">Commvault"和StorageGRID软件要求</block>
-  <block id="b301ee4b9911f0f8321c64e6c4bee15b" category="paragraph">下表列出了在我们的测试中安装在VMware软件上的Commvell和NetApp StorageGRID软件的软件要求。安装了四个MediaAgent数据传输管理器和一个CommServe服务器。在测试中、我们为VMware基础架构实施了10 Gbps网络连接。下表</block>
-  <block id="0f0740e8993dbdec76dca742beba6153" category="paragraph">下表列出了Commvaults软件的总体系统要求：</block>
-  <block id="50206f2358d7c5fce774f80e114e73f4" category="paragraph">在测试环境中、VMware上的NetApp E系列E2812存储阵列上部署了一个虚拟主管理节点和一个虚拟网关节点。每个节点都位于一台单独的服务器上、具有下表所述的最低生产环境要求：</block>
-  <block id="85e7d98a8f11e7daca0801c35ec37b71" category="paragraph">下表列出了StorageGRID虚拟管理节点和网关节点的要求：</block>
   <block id="02a8b3b83eb008ecdcb701c8575e79b3" category="summary">了解StorageGRID中的管理安全功能。</block>
   <block id="7c850e41b876cefed53e05371dd22fcc" category="doc">管理安全性功能</block>
   <block id="21021ea0e52be8e9c599f4dff41e5be0" category="cell">功能</block>
@@ -3458,4 +3451,13 @@ StorageGRID可以通过为存储节点或运行负载平衡器和管理节点的
   <block id="9bcef99ac69179506104bc1a219370b4" category="list-text"><block ref="778e8289811af1130cb32a43d9f5bebf" prefix="" category="inline-code"></block></block>
   <block id="85d18b76832b43fb6d1cbc2dbcbb077d" category="list-text"><block ref="b601ce715bcbacbaf5adf14ea523938a" prefix="" category="inline-code"></block></block>
   <block id="1ea1e8a4588340cf0e25df3c8bc69bb7" category="list-text"><block ref="09f7639dfb26383ef118c948a1c0001b" prefix="" category="inline-code"></block> 例如，请参见以下示例命令：</block>
+  <block id="41cc091f417ae093eb274aa009019d66" category="summary">查看已测试的 Commvault 和 StorageGRID 解决方案，包括实验室设置中使用的 ILM 策略、硬件规格和软件要求。</block>
+  <block id="b8a6b4a259de4b07e5aefc2ccea25418" category="doc">测试的 Commvault 和 NetApp StorageGRID 解决方案配置</block>
+  <block id="f1dd4cd4ce532245e92e8b5497218724" category="paragraph">经过测试的解决方案将 Commvault 数据保护软件和 NetApp StorageGRID 对象存储集成到一个联合备份解决方案中。在规划自己的部署时，请将实验室配置作为参考。</block>
+  <block id="7228cf058fb7ffe206ae122766c469d6" category="paragraph">在实验室设置中， StorageGRID 环境由四个 NetApp StorageGRID SG5712 设备、一个虚拟主管理节点和一个虚拟网关节点组成。SG5712 设备是入门级选项，是基准配置。选择更高性能的设备选项，如 NetApp StorageGRID SG5760 或 SG6060 ，可以提供显著的性能优势。请咨询您的 NetApp StorageGRID 解决方案架构师以获得规模调整帮助。</block>
+  <block id="d276e52b5b2f2298ab75b5e815caee86" category="paragraph">具有 10Gbps 网络的 StorageGRID SG5712 设备是入门级选项，代表基准配置。或者，可以将 SG5712 配置为 25Gbps 网络。下表描述了本测试中使用的 NetApp StorageGRID 硬件：</block>
+  <block id="52d5621180021e5db42bbb5deff3ba4a" category="paragraph">本节介绍了为进行测试而安装在 VMware 上的 Commvault 和 NetApp StorageGRID 软件。安装了四个 MediaAgent 数据传输管理器和一个 CommServe 服务器。在测试中，为 VMware 基础架构实施了 10Gbps 网络。</block>
+  <block id="924c4b4a482431806d4106247d0842a3" category="paragraph">下表列出了 Commvault 软件的总系统要求：</block>
+  <block id="e06cb416661e251ece85604266f5fc35" category="paragraph">在测试环境中，一个虚拟主管理节点和一个虚拟网关节点部署在 NetApp E-Series E2812 存储阵列上的 VMware 上。每个节点都位于满足生产环境最低要求的单独服务器上。</block>
+  <block id="bf35b7e7a24afb8fe4a9fa8a0daa758b" category="paragraph">下表列出了 StorageGRID 虚拟管理节点和网关节点的要求：</block>
 </blocks>
